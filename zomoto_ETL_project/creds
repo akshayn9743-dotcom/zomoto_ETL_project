@@ -1,0 +1,22 @@
+snowflake_passward - Royalenfield@1998
+user_name - AKSHAYN9743
+account_identifier - CCTHUVL-FT51736
+user - AKSHAYN9743
+STORAGE_AWS_IAM_USER_ARN  -  arn:aws:iam::794603285074:user/8ryn2000-s
+STORAGE_AWS_EXTERNAL_ID - AL23919_SFCRole=6_KjA8WSKc9Eh630oie2b00HhExus=
+
+STORAGE_AWS_EXTERNAL_ID - AL23919_SFCRole=6_KjA8WSKc9Eh630oie2b00HhExus=
+
+zomato:
+  outputs:
+    dev:
+      account: CCTHUVL-FT51736
+      database: ZOMATO
+      password: Royalenfield@1998
+      role: DBT_ROLE
+      schema: STAGING
+      threads: 8
+      type: snowflake
+      user: AKSHAYN9743
+      warehouse: ZOMATO_WH
+  target: dev
